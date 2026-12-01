@@ -36,3 +36,9 @@ mejores_productos/
 migrations/
 my_env/
 *.csv
+*.csv
+*.db
+instance/
+.venv/
+my_env/
+.DS_Store
